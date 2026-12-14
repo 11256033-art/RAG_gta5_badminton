@@ -1,0 +1,7 @@
+langchain-text-splitters
+sentence-transformers
+supabase
+openai
+python-dotenv
+streamlit
+requests
